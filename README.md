@@ -387,7 +387,7 @@ uv run patch-precedent eval score --results eval/results/20261127T040059Z
 uv run patch-precedent eval report --results eval/results/20261127T040059Z
 ```
 
-Run your own evaluation (uses Claude Code usage; needs a logged-in Claude Code CLI):
+Run your own evaluation (optional; uses Claude Sonnet, `claude-sonnet-5-5`, through the Claude Code CLI). Log in once with `claude`, or put your own Anthropic API key in the environment as `ANTHROPIC_API_KEY` before running; Patch Precedent passes the environment straight to Claude Code and never reads or stores the key:
 
 ```bash
 uv run patch-precedent demo all
