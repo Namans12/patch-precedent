@@ -505,7 +505,7 @@ The unit suite is 369 tests and runs offline in about 25 seconds.
 - Claude Code 2.1.292 with `claude-sonnet-5-5`: the agent under test in `eval run` only.
 - Vercel hosts the static site; the optional deploy step uses the Vercel CLI through Node.
 - Google Fonts serves Playfair Display, Inter and JetBrains Mono (SIL Open Font License 1.1).
-- Pixelcraft, the intro effect, is by the repository author (MIT). The Enter button is adapted from [Uiverse.io by adamgiebl](https://uiverse.io/adamgiebl/new-bird-34) (MIT).
+- The intro page's Enter button is adapted from [Uiverse.io by adamgiebl](https://uiverse.io/adamgiebl/new-bird-34) (MIT).
 - Headless Chrome renders `lockup.png` from `site/tools/render-lockup.html` (optional).
 
 [NOTICE](NOTICE) lists the licenses and exactly what is used from relatedb/relate.
